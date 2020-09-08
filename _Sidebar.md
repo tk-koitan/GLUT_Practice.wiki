@@ -1,2 +1,2 @@
-[Home](Home) \\
-[Test](Test)
+[Home](Home) <br>
+[Test](Test) <br>
